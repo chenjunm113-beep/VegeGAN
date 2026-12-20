@@ -1,0 +1,11 @@
+# VegeGAN training and TensorBoard logging (Python 3.11 or 3.12)
+torch==2.5.1
+numpy==1.26.4
+pandas==2.2.3
+einops==0.8.1
+matplotlib==3.10.8
+tensorboard==2.20.0
+tqdm==4.67.1
+
+# TensorBoard 2.20 uses pkg_resources in its command-line entry point.
+setuptools==80.9.0
